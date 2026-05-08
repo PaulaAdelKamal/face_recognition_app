@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/
+unknown_faces/
+Milvus_Data/
+volumes/
